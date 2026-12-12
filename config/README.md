@@ -1,5 +1,8 @@
 # 📖 Calibre Web Automated Configuration: A Most Orderly Affair ☕📚
 
+> [!IMPORTANT]
+> **The standalone Calibre-Web Automated repository is deprecated.** Use the `calibre-web-automated` preset in Plundarr and see the [Calibre-Web Automated storage and configuration guide](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/calibre-web-automated/config/README.md).
+
 My dear reader,
 
 Contained within this modest **`config`** directory are the vital records and domestic arrangements of your Calibre Web Automated estate. Though not as grand as Pemberley, it is every bit as necessary for the running of a respectable ebook catalogue.
